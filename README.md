@@ -1,59 +1,68 @@
-# SR³ ENT & Surgical Centre Website
+<div align="center">
 
-A public-facing clinic website for SR³ ENT & Surgical Centre in Lucknow. It is intended to help visitors learn about the clinic, review published service information, and find contact or appointment pathways.
+# SR³ ENT & Surgical Centre
 
-> Website copy and medical/service claims should be reviewed by the clinic's authorized staff before release. This website is not a substitute for professional medical advice.
+**Clinic information & appointment pathways**
 
-## Technology stack
+A public-facing website for SR³ ENT & Surgical Centre in Lucknow, designed to present clinic information and contact options.
 
-- React and TypeScript
-- Vite
-- React Router
-- Lucide icons
-- ESLint and TypeScript build checks
+![React](https://img.shields.io/badge/React-2563EB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-475569?style=flat-square)
+![React Router](https://img.shields.io/badge/React%20Router-0D9488?style=flat-square)
 
-See `package.json` for the authoritative dependencies and scripts.
+[Overview](#overview) · [Quick start](#quick-start) · [Configuration](#configuration) · [Deployment](#deployment)
 
-## Requirements
+</div>
 
-- Node.js
-- npm
+---
 
-## Run locally
+## Overview
+
+- Clinic and published service information
+- Contact and appointment pathways
+- Responsive navigation and search metadata
+
+## Quick start
+
+**Requirements:** Node.js · npm.
 
 ```bash
 git clone https://github.com/EllowDigital/SR3CLINIC-IN.git
 cd SR3CLINIC-IN
+git switch dev
 npm ci
 npm run dev
 ```
 
-## Build and preview
+Open the local development URL printed in the terminal.
 
-```bash
-npm run build
-npm run lint
-npm run preview
-```
+## Developer commands
 
-Run a production build before publishing and review the browser console for errors.
+| Command | Purpose |
+| :--- | :--- |
+| `npm run lint` | Lint source |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview build |
 
-## Content and privacy
+See [package.json](package.json) for all scripts and dependencies. Work on `dev` and open a pull request into `main`.
 
-- Verify clinic name, contact details, service information, appointment instructions, and medical wording with the clinic.
-- Do not store patient records, test results, prescriptions, or health histories in static frontend code, source control, or public issue attachments.
-- If a contact or appointment form is connected to an external service, review that service's privacy/security configuration and disclose relevant data handling.
-- Keep private provider credentials on a trusted backend; never embed them in client-side environment variables.
-- Review third-party analytics and embedded services against the clinic's privacy notice.
+## Configuration
 
-## Deployment checklist
+Never store patient records, prescriptions, test results or health histories in frontend code, Git or public issue attachments. Keep provider credentials on a trusted backend. Review external contact services, analytics, embeds and privacy disclosures.
 
-Verify the intended production domain, canonical URL, redirects, page metadata, mobile layouts, accessibility, and contact links. Do not publish changes to live clinical content without authorization.
+## Deployment
 
-## Security reporting
+Obtain clinic authorization for medical wording, services, contact information and appointment instructions. Verify mobile layout, accessibility, canonical domain, metadata and redirects. The website is not a substitute for professional medical advice.
 
-Do not publish patient information or secrets in GitHub issues. Report security concerns privately to the maintainer.
+## Contributing & license
 
-## License
+Keep changes focused and include validation results. Follow [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md); report vulnerabilities privately rather than exposing credentials or personal data.
 
-See [LICENSE](LICENSE). No open-source license for project-specific code, branding, clinic content, or assets is granted by this repository unless the applicable rights holder explicitly authorizes it. Third-party components remain subject to their own licenses.
+See [LICENSE](LICENSE). Project-specific code, branding, copy and assets are not granted for open-source reuse unless expressly authorized by the rights holder. Third-party dependencies retain their own licenses.
+
+---
+
+<div align="center">
+<sub>Developed by <a href="https://github.com/EllowDigital">EllowDigital</a> · <a href="https://github.com/EllowDigital/SR3CLINIC-IN/issues">Project issues</a></sub>
+</div>
